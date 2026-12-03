@@ -3,6 +3,7 @@
     {
       "hash": "db343a69f21f77710bbc209d17f431ca900ac3c934da6fcc97a3ec94ae4bd1f8",
       "status": "active",
+      "createdAt": "2026-11-30T19:22:19.948Z",
       "expiresAt": "permanent",
       "tokenType": "telegram_bot"
     }
